@@ -1,0 +1,63 @@
+.acordeon {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 1rem 0;
+  border: 2px solid rgb(78, 34, 47);
+  border-radius: 1rem;
+  transition: 200ms ease-in-out;
+}
+
+.acordeon.open,
+.acordeon:hover {
+  background: linear-gradient(135deg, #050000 0%, #120000 40%, #1a0000 100%);
+  border: 2px solid red;
+  box-shadow: 0px 4px 8px rgb(121, 10, 10);
+  transform: translateY(-2px);
+}
+
+/* Ícone para rotacionar */
+.trigger .arrow {
+  transform-style: preserve-3d;
+  transform: rotateX(180deg);
+}
+.acordeon.open .trigger .arrow {
+  transform: rotateX(0deg);
+}
+
+.acordeon .trigger {
+  font-size: 1.5rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  color: white;
+  background-color: transparent;
+  border: none;
+}
+
+.acordeon .trigger h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.acordeon .trigger:hover {
+  cursor: pointer;
+}
+
+.acordeon .content {
+  overflow: hidden;
+  height: 0;
+  opacity: 0;
+  transition: opacity .25s ease-in-out;
+}
+
+.acordeon.open .content {
+  display: inline-block;
+  padding: 0 1rem 1rem 2rem;
+  height: auto;
+  opacity: 1;
+}

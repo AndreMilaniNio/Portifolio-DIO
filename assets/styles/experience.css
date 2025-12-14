@@ -1,0 +1,13 @@
+.experience {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.experience .period {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}

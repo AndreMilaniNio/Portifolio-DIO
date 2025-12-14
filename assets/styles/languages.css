@@ -1,0 +1,20 @@
+.languages {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.languages li {
+  padding-right: 1rem;
+  display: flex; 
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.languages li .fa-check {
+  font-size: 0.5rem;
+}

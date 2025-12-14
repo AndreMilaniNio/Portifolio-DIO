@@ -1,0 +1,51 @@
+{
+  "name": "André Ramos",
+  "photo": "https://avatars.githubusercontent.com/u/192252647?v=4",
+  "job": "Desenvolvedor Fullstack",
+  "location": "Minas Gerais - BR",
+  "phone": "(32) 98490-8251",
+  "email": "andremilani34@gmail.com",
+  "skills": {
+    "softSkills": [
+      "Empatia",
+      "Liderança",
+      "Trabalho em equipe",
+      "Flexibilidade",
+      "Organização",
+      "Facilidade de aprendizado",
+      "Comunicação",
+      "Resolução de problemas",
+      "Versatilidade"
+    ]
+  },
+  "languages": ["Português BR", "Inglês (básico)", "Espanhol (básico)"],
+  "portfolio": [
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma Pokedex",
+      "url": "https://github.com/RenanJPaula/js-developer-pokedex",
+      "github": true
+    },
+    {
+      "name": "Curso Ministrado na DIO para a criação de uma página de portfolio",
+      "url": "https://github.com/RenanJPaula/js-developer-portfolio",
+      "github": true
+    }
+  ],
+  "professionalExperience": [
+    {
+      "name": "Galactic UI Engineer / NebulaCorp",
+      "period": "Mar 2032 - Present",
+      "description": "Responsável por projetar interfaces holográficas para naves interplanetárias. Atuou na criação do sistema de navegação por gestos e aprimoramento da experiência do usuário em ambientes de gravidade zero."
+    },
+    {
+      "name": "Front-end Sorcerer / Arcane Labs",
+      "period": "Jul 2027 - Feb 2032",
+      "description": "Desenvolveu portais mágicos interativos utilizando HTML místico, CSS arcano e JavaScript encantado. Criou um framework próprio para conjuração de animações fluidas e responsivas."
+    },
+    {
+      "name": "Digital Time Traveler Intern / ChronoTech",
+      "period": "Sep 2025 - Jun 2028",
+      "description": "Auxiliou na manutenção de aplicações temporais capazes de acessar versões passadas da própria internet. Implementou correções em linhas de código antes mesmo que os bugs existissem."
+    }
+  ]
+}

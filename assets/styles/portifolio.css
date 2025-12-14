@@ -1,0 +1,35 @@
+.portifolio {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.portifolio li {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-bottom: 1.5rem;
+  gap: 6px;
+}
+
+.portifolio li .title {
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.portifolio li a {
+  color: rgb(226, 57, 57);
+  text-decoration: none;
+  line-break: anywhere;
+}
+
+.portifolio li .title .fa-github {
+  font-size: 1.25rem;
+}
+
